@@ -167,9 +167,9 @@ def enforce_text_edit_limits(
 
     if modified:
         cursor_position: int = edit.textCursor().position()
-        edit.blockSignals(b=True)
+        edit.blockSignals(True)  # noqa: FBT003
         edit.setPlainText("\n".join(lines))
-        edit.blockSignals(b=False)
+        edit.blockSignals(False)  # noqa: FBT003
 
         # Restore cursor position
         cursor = edit.textCursor()
