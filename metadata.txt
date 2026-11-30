@@ -1,7 +1,7 @@
 [general]
 name=UTEC Layer Tools (dev)
 
-version=2.1
+version=2.2
 changelog=
 
     Version 2.2:
