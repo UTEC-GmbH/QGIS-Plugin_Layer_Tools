@@ -133,7 +133,7 @@ class ProjectVariablesDialog(QDialog):
                 edit.setAcceptRichText(False)
                 edit.setTabChangesFocus(True)
                 edit.setPlainText(get_current_variable_value(self.project, variable))
-                edit.setMaximumHeight(50)
+                edit.setMaximumHeight(60)
                 if (max_lines := variable.max_lines) is not None and (
                     max_chars := variable.max_chars_per_line
                 ) is not None:

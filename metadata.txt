@@ -1,8 +1,12 @@
 [general]
 name=UTEC Layer Tools (dev)
 
-version=2.1
+version=2.2
 changelog=
+
+    Version 2.2:
+    - 🤏 diverse kleine Verbesserungen am Code und in den Menus
+    - 🐞 Bugfix: Drucklayout-Menu
 
     Version 2.1:
     - 👍 Verbesserung: Wenn Datenquellen aus dem GeoPackage gelöscht werden, wird auch gleich VACUUM ausgeführt, um den Speicherplatz freizugeben
